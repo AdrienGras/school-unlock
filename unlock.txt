@@ -83,3 +83,31 @@
 
 # → ouvrir le jour J, au lancement de l'évaluation (commenter la ligne)
 #/docs/coda/b2/api-developpement/evaluation
+
+# ─────────────────────────────────────────────────────────────────────────────
+# PHP — Développement backend (B1). Lowify en quatre parties et évaluation,
+# VERROUILLÉES par défaut. Le reste du module reste ouvert.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# → ouvrir le jeudi 17/12 après-midi (J3), après les quickies
+/docs/coda/b1/php/ateliers/lowify/catalogue
+
+# → ouvrir le vendredi 18/12 matin (J4), à la fin de la partie 1
+/docs/coda/b1/php/ateliers/lowify/accueil-recherche
+
+# → ouvrir le vendredi 18/12 après-midi (J4), avec les consignes de vacances
+/docs/coda/b1/php/ateliers/lowify/comptes
+/docs/coda/b1/php/ateliers/lowify/playlists
+
+# → ouvrir le mardi 05/01 (J6), au lancement du projet d'évaluation
+/docs/coda/b1/php/evaluation
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Symfony — Développement backend MVC (B1). Module en préparation : tout est
+# verrouillé SAUF la racine /docs/coda/b1/symfony, qui reste lisible
+# (verrouiller la racine fermerait tout le module, portée par préfixe).
+# ─────────────────────────────────────────────────────────────────────────────
+/docs/coda/b1/symfony/cours
+/docs/coda/b1/symfony/cheatsheets
+/docs/coda/b1/symfony/ateliers
+/docs/coda/b1/symfony/evaluation
