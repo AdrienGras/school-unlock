@@ -89,6 +89,13 @@
 # VERROUILLÉES par défaut. Le reste du module reste ouvert.
 # ─────────────────────────────────────────────────────────────────────────────
 
+# PROVISOIRE : la page Lowify d'avant le découpage est encore celle servie en
+# ligne tant que le site n'est pas redéployé. Cette ligne la ferme. Par portée
+# de préfixe, elle verrouille AUSSI les quatre parties ci-dessous : le 17/12,
+# commenter CETTE ligne EN MÊME TEMPS que celle de `catalogue`, sinon rien ne
+# s'ouvre. Après déploiement, on peut la supprimer.
+/docs/coda/b1/php/ateliers/lowify
+
 # → ouvrir le jeudi 17/12 après-midi (J3), après les quickies
 /docs/coda/b1/php/ateliers/lowify/catalogue
 
