@@ -99,8 +99,8 @@
 #/docs/coda/b1/php/ateliers/lowify/comptes
 #/docs/coda/b1/php/ateliers/lowify/playlists
 
-# → ouvrir le mardi 05/01 (J6), au lancement du projet d'évaluation
-/docs/coda/b1/php/evaluation
+# → ouvrir le mardi 05/01 (J6), au lancement du projet libre (la fiche Lowify reste ouverte)
+/docs/coda/b1/php/evaluation/projet-libre
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Symfony — Développement backend MVC (B1). Module en préparation : tout est
