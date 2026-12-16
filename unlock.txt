@@ -90,14 +90,14 @@
 # ─────────────────────────────────────────────────────────────────────────────
 
 # → ouvrir le jeudi 17/12 après-midi (J3), après les quickies
-/docs/coda/b1/php/ateliers/lowify/catalogue
+#/docs/coda/b1/php/ateliers/lowify/catalogue
 
 # → ouvrir le vendredi 18/12 matin (J4), à la fin de la partie 1
-/docs/coda/b1/php/ateliers/lowify/accueil-recherche
+#/docs/coda/b1/php/ateliers/lowify/accueil-recherche
 
 # → ouvrir le vendredi 18/12 après-midi (J4), avec les consignes de vacances
-/docs/coda/b1/php/ateliers/lowify/comptes
-/docs/coda/b1/php/ateliers/lowify/playlists
+#/docs/coda/b1/php/ateliers/lowify/comptes
+#/docs/coda/b1/php/ateliers/lowify/playlists
 
 # → ouvrir le mardi 05/01 (J6), au lancement du projet d'évaluation
 /docs/coda/b1/php/evaluation
