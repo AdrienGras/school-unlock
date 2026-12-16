@@ -100,6 +100,7 @@
 #/docs/coda/b1/php/ateliers/lowify/playlists
 
 # → ouvrir le mardi 05/01 (J6), au lancement du projet libre (la fiche Lowify reste ouverte)
+/docs/coda/b1/php/evaluation/controle
 /docs/coda/b1/php/evaluation/projet-libre
 
 # ─────────────────────────────────────────────────────────────────────────────
