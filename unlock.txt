@@ -100,7 +100,6 @@
 #/docs/coda/b1/php/ateliers/lowify/playlists
 
 # → ouvrir le vendredi 18/12 à 9 h 30 (J4), à l'installation du contrôle surveillé
-/docs/coda/b1/php/evaluation/controle
 
 # → ouvrir le mardi 05/01 (J6), au lancement du projet libre (la fiche Lowify reste ouverte)
 /docs/coda/b1/php/evaluation/projet-libre
